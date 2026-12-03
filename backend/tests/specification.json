@@ -1,0 +1,27 @@
+{
+  "name": "Bomberos Jarabacoa",
+  "description": "",
+  "entity_name": "employee",
+  "stack": {
+    "frontend": "react",
+    "backend": "fastapi",
+    "database": "postgresql"
+  },
+  "fields": [
+    {
+      "name": "name",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "phone",
+      "type": "integer",
+      "required": true
+    },
+    {
+      "name": "birthdate",
+      "type": "date",
+      "required": true
+    }
+  ]
+}
